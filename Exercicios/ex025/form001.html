@@ -11,12 +11,34 @@
     </style>
 </head>
 <body>
+    <!--
+    As labels ajudam o navegador a entender a relação dos campos de input ao que o usuario vai digitar nele. Não se faz formulários sem as labels.
+    
+    Quando enviamos um formulario os dados que preenchemos por padrão vao para a URL do site, o que não é bom para senhas.
+
+    No HTML existem dois métodos de envio:
+
+    . GET: mostra na url os dados digitados. Ele é utilizado para dados não sensiveis e, nele vc só pode enviar até 3mil bytes que seriam aproximadamente 3mil palavras.
+
+    . POST Não mostra na url os dados digitados, porém ainda não protege os dados. Para conseguir protege los é necessário usar https que é um outro protocolo de transmissão de dados. E para isso vc vai ter que estudar bem mais.
+    -->
     <h1>Meu primeiro formulário</h1>
-    <form>
-        <p>Nome: <input type="text" name="nome" id="nome"></p>
-        <p>Sobrenome: <input type="text" name="sobrenome" id="sobrenome"></p>
-        <p><input type="submit" value="Enviar"></p>
+    <form action="cadastro.php" method="get" autocomplete="off">
+
+        <p><label for="inome">Nome:</label>
+            <input type="text" name="nome" id="inome"></p>
+
+        <p><label for="isobrenome">Sobrenome:</label> 
+            <input type="text" name="sobrenome" id="isobrenome"></p>
+
+        <p><input type="submit" value="Enviar"></p><!--Normalmente nos mandamos os dados para outra linguagem de programação. Por exemplo: Java, PHP...-->
     </form>
 </body>
 </html>
+
+
+
+
+
+
 
