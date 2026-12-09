@@ -16,3 +16,12 @@ html{
 menu{
     display: none;/*para não exibir o menu*/
 }
+
+article{
+    width: 100%;
+}
+
+article::after{
+    content: 'Esse artigo foi impresso através do site www.exemplo.com';
+}
+
