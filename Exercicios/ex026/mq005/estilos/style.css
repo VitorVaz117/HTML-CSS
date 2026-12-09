@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body, html{
+    background-color: rgb(200, 200, 200);
+}
+
+header{
+    background-color: gray;
+    padding: 10px;
+}
+
+header > h1{
+    padding: 10px;
+    text-align: center;   
+}
+
+i#burguer{ 
+    color: black;
+    display: flex;
+    margin: auto;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+i#burguer:hover{
+    color: white;
+}
+
+menu{
+    display: none;
+}
+
+menu > ul{
+    list-style-type: none;
+}
+
+menu a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(72, 72, 72);
+    color: white;
+    border-top: 2px solid grey;
+}
+
+menu a:hover{
+    background-color: rgba(128, 128, 128, 0.651);
+}
+
+main{
+    width: 90vw;
+    background-color: white;
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+article > h2{
+    padding-bottom: 20px;
+}
+
+article > p{
+    text-align: justify;
+    margin-bottom: 20px;
+    text-indent: 20px;
+}
+
+
+

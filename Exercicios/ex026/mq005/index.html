@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media-queries.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body onresize="mudouTamanho()">
+    <header>
+        <h1>Meu site</h1>
+        <i class="fa-solid fa-bars" id="burguer" onclick="clickMenu()"></i>
+        <menu id="itens">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>Testando Media Queries</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, consequatur commodi nihil velit soluta incidunt blanditiis! Sapiente at repellat, nemo deserunt, fugit ducimus consectetur delectus quasi cupiditate ipsa facilis adipisci. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa voluptatibus, unde voluptatum quidem itaque voluptas asperiores quis, neque quae eos quibusdam culpa, aperiam officiis numquam rerum? Amet odio quia ipsam.</p>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, consequatur commodi nihil velit soluta incidunt blanditiis! Sapiente at repellat, nemo deserunt, fugit ducimus consectetur delectus quasi cupiditate ipsa facilis adipisci. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa voluptatibus, unde voluptatum quidem itaque voluptas asperiores quis, neque quae eos quibusdam culpa, aperiam officiis numquam rerum? Amet odio quia ipsam.</p>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, consequatur commodi nihil velit soluta incidunt blanditiis! Sapiente at repellat, nemo deserunt, fugit ducimus consectetur delectus quasi cupiditate ipsa facilis adipisci. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa voluptatibus, unde voluptatum quidem itaque voluptas asperiores quis, neque quae eos quibusdam culpa, aperiam officiis numquam rerum? Amet odio quia ipsam.</p>
+        </article>
+    </main>
+    <script>
+        function mudouTamanho() {
+            if (window.innerWidth >= 768) {
+                itens.style.display = 'block'
+            } else {
+                itens.style.display = 'none'
+            }
+        }
+
+        function clickMenu() {
+            if (itens.style.display == 'block'){
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+</html>
+
+

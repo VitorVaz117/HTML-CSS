@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+/*até 768px mostra o hamburguer*/
+
+@media screen and (min-width: 768px) {
+    i#burguer{
+        display: none; /*retira o hambuguer*/
+    }
+
+    menu{
+        display: block;
+    }
+
+    menu > ul > li{
+        display: inline-block;
+    }
+
+    main{
+        width: 768px;
+    }
+}
+
+
+
