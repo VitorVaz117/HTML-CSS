@@ -1,6 +1,4 @@
-@charset "UTF-8";
-
-/*Estilo para telas*/
+@charset "UTF-8"; /*Estilo para telas*/
 
 *{
     margin: 0;
@@ -37,3 +35,5 @@ article{
     display: block;
     margin: auto;
 }
+
+
